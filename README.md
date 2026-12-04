@@ -16,7 +16,9 @@ The project uses PostgreSQL for data storage, Python and Pandas for data process
 ## Project Structure
 
 ```text
-Milano_Store_Analytics/
+milano-store-analytics/
+├── README.md
+├── dashboard.png
 ├── data/
 │   └── completed_sales.csv
 ├── sql/
