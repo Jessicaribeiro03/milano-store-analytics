@@ -58,3 +58,7 @@ The interactive dashboard includes sales performance indicators, revenue analysi
 ## Project Objective
 
 To develop practical skills in SQL, Python, data analysis, data transformation, and business intelligence by building an end-to-end analytics project.
+
+## Dashboard Preview
+
+![Milano Store Analytics Dashboard](dashboard.png)
